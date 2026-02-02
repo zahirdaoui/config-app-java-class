@@ -1,0 +1,4 @@
+com\javaconfig\config\WebMvcConfig.class
+com\javaconfig\config\RootConfig.class
+com\javaconfig\config\WebAppInitializer.class
+com\javaconfig\controller\HomeController.class
